@@ -1,0 +1,867 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fleur &amp; Flour — Luxury Artisan French Bakery</title>
+  <meta name="description" content="Heritage grain sourdough, laminated viennoiserie and classical French patisserie. Handcrafted in Bangkok. Order online or visit us Tuesday–Sunday."/>
+  <meta name="theme-color" content="#F7F2EA"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link rel="stylesheet" href="css/main.css"/>
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Fleur &amp; Flour — Luxury Artisan French Bakery"/>
+  <meta property="og:description" content="Heritage grain sourdough, laminated viennoiserie and classical French patisserie."/>
+  <meta property="og:image" content="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=1200&q=80"/>
+  <meta property="og:type" content="website"/>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════════════
+     ANNOUNCEMENT BAR
+══════════════════════════════════════════════════ -->
+<div class="announcement-bar" id="announcement-bar" role="note">
+  <span>✦</span>
+  &nbsp;Free delivery on orders over <span>฿ 800</span> · Use code
+  <span>FIRSTBATCH</span> for 10% off your first order&nbsp;
+  <span>✦</span>
+  <button class="close-bar" aria-label="Close announcement">&times;</button>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     NAVBAR
+══════════════════════════════════════════════════ -->
+<header>
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+      <div class="navbar-inner">
+
+        <!-- Logo -->
+        <a href="#" class="nav-logo" aria-label="Fleur &amp; Flour home">
+          <img src="pics/logo7.png" alt="Fleur & Flour Logo" style="height: 50px;">
+          <div class="nav-logo-text">
+            <span class="nav-logo-name">Fleur &amp; Flour</span>
+            <span class="nav-logo-sub">Artisan Bakery · Bangkok</span>
+          </div>
+        </a>
+
+        <!-- Desktop links -->
+        <ul class="nav-links" role="list">
+          <li><a class="nav-link active" href="#featured">Products</a></li>
+          <li><a class="nav-link" href="#about">Our Story</a></li>
+          <li><a class="nav-link" href="#gallery">Gallery</a></li>
+          <li><a class="nav-link" href="#reviews">Reviews</a></li>
+          <li><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+
+        <!-- Actions -->
+        <div class="nav-actions">
+          <button class="nav-icon-btn" aria-label="Search products">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </button>
+          <button class="nav-icon-btn" data-open-cart aria-label="Open cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+              <line x1="3" y1="6" x2="21" y2="6"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+            <span class="nav-cart-count" id="cart-badge">0</span>
+          </button>
+          <a href="#featured" class="btn btn-primary" style="font-size:0.72rem; padding:0.7rem 1.5rem;">
+            Order Now
+          </a>
+          <!-- Hamburger -->
+          <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+      </div>
+    </div>
+  </nav>
+</header>
+
+<!-- Mobile Menu -->
+<nav class="mobile-menu" id="mobile-menu" aria-label="Mobile navigation">
+  <a class="mobile-nav-link" href="#featured">Products</a>
+  <a class="mobile-nav-link" href="#about">Our Story</a>
+  <a class="mobile-nav-link" href="#gallery">Gallery</a>
+  <a class="mobile-nav-link" href="#reviews">Reviews</a>
+  <a class="mobile-nav-link" href="#contact">Contact</a>
+  <div class="mobile-menu-footer">
+    Handcrafted in Bangkok, baked with love.
+  </div>
+</nav>
+
+<!-- ══════════════════════════════════════════════════
+     HERO
+══════════════════════════════════════════════════ -->
+<section class="hero" id="home" aria-label="Welcome to Fleur &amp; Flour">
+
+  <div class="hero-content">
+    <div class="eyebrow">
+      Artisan French Bakery · Bangkok
+    </div>
+    <h1 class="hero-title">
+      Bread baked with
+      <em>passion.</em><br>
+      <span class="line-indent">Pastry made with</span>
+      <em>&nbsp;love.</em>
+    </h1>
+    <p class="hero-desc">
+      Heritage grain sourdough, laminated viennoiserie and
+      classical French patisserie — handcrafted in small batches
+      every morning, six days a week.
+    </p>
+    <div class="hero-ctas">
+      <a href="#featured" class="btn btn-primary btn-lg">
+        Explore the Menu
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+          <path d="M5 12h14M12 5l7 7-7 7"/>
+        </svg>
+      </a>
+      <a href="#about" class="btn btn-outline">
+        Our Story
+      </a>
+    </div>
+    <div class="hero-trust" role="list">
+      <div class="hero-trust-item" role="listitem">
+        <span class="dot"></span>
+        Since 2019
+      </div>
+      <div class="hero-trust-item" role="listitem">
+        <span class="dot"></span>
+        Heritage grain
+      </div>
+      <div class="hero-trust-item" role="listitem">
+        <span class="dot"></span>
+        AOP butter
+      </div>
+      <div class="hero-trust-item" role="listitem">
+        <span class="dot"></span>
+        No additives
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <img
+      id="hero-img"
+      class="hero-img"
+      src="pics/barkey-main7.png"
+      alt="Artisan bread and pastries at Fleur &amp; Flour bakery"
+      fetchpriority="high"
+      width="1400" height="900"
+    />
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-badge" aria-label="20 hour fermentation">
+      <div class="hero-badge-num">20h</div>
+      <div class="hero-badge-label">Fermentation</div>
+    </div>
+  </div>
+
+  <div class="scroll-indicator" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+      <path d="M12 5v14M5 12l7 7 7-7"/>
+    </svg>
+    Scroll
+  </div>
+
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     MARQUEE
+══════════════════════════════════════════════════ -->
+<div class="marquee-strip" aria-hidden="true">
+  <div class="marquee-track" id="marquee-track">
+    <div class="marquee-item">Heritage Grain Sourdough<span class="marquee-sep"></span></div>
+    <div class="marquee-item">French AOP Butter<span class="marquee-sep"></span></div>
+    <div class="marquee-item">20-Hour Cold Fermentation<span class="marquee-sep"></span></div>
+    <div class="marquee-item">No Additives<span class="marquee-sep"></span></div>
+    <div class="marquee-item">Baked Fresh Daily<span class="marquee-sep"></span></div>
+    <div class="marquee-item">Tuesday – Sunday<span class="marquee-sep"></span></div>
+    <div class="marquee-item">Classic Patisserie<span class="marquee-sep"></span></div>
+    <div class="marquee-item">Laminated Viennoiserie<span class="marquee-sep"></span></div>
+  </div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     FEATURED PRODUCTS
+══════════════════════════════════════════════════ -->
+<section class="section" id="featured" aria-labelledby="featured-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="eyebrow">From the Oven</div>
+      <h2 class="display-h2" id="featured-heading">
+        Today's Selection
+      </h2>
+      <p class="body-lg" style="margin-top:0.75rem; max-width:52ch">
+        Everything is made to order and available while stocks last.
+        We bake once a day — early morning, in small batches.
+      </p>
+    </div>
+
+
+    <!-- Product Search -->
+    <div class="search-bar-wrap" role="search" aria-label="Search products">
+      <div class="search-bar">
+        <svg class="search-bar-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+        </svg>
+        <input
+          id="search-input"
+          class="search-bar-input"
+          type="search"
+          placeholder="Search by name, category or ingredient…"
+          aria-label="Search products"
+          autocomplete="off"
+        />
+        <button class="search-bar-clear" id="search-clear" aria-label="Clear search" style="display:none">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Category filter -->
+    <div id="categories-grid" class="categories-grid" role="list" aria-label="Filter by category"></div>
+
+    <div style="height: 2.5rem"></div>
+
+    <!-- Product grid -->
+    <div id="featured-grid" class="products-grid" role="list" aria-label="Featured products"></div>
+
+    <div class="section-footer">
+      <a href="#contact" class="btn btn-outline">
+        See Full Menu →
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     BESTSELLERS
+══════════════════════════════════════════════════ -->
+<section class="section section-alt" id="bestsellers" aria-labelledby="bestsellers-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="eyebrow">Most Ordered</div>
+      <h2 class="display-h2" id="bestsellers-heading">
+        Bakery Favourites
+      </h2>
+    </div>
+
+    <div class="bestsellers-layout">
+      <div class="bestsellers-featured reveal" id="bestseller-featured" role="button" tabindex="0"
+           aria-label="View top bestseller"></div>
+      <div id="bestseller-list" class="bestsellers-list"></div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     ABOUT
+══════════════════════════════════════════════════ -->
+<section class="section" id="about" aria-labelledby="about-heading">
+  <div class="container">
+    <div class="about-layout">
+
+      <!-- Images -->
+      <div class="about-images reveal">
+        <img
+          class="about-img-main"
+          src="pics/in-a-cozy-and-sunlit-bakery.jpg"
+          alt="Our baker at work in the early morning"
+          loading="lazy" width="800" height="1000"
+        />
+        <img
+          class="about-img-accent"
+          src="pics/1000_F_58971315_U9m7QPxjqBocV7YC6uwjdzQcKoopJhxd.jpg"
+          alt="Freshly scored sourdough ready for the oven"
+          loading="lazy" width="500" height="500"
+        />
+        <div class="about-img-badge" aria-label="7 years of baking">
+          <div class="about-img-badge-num">7</div>
+          <div class="about-img-badge-label">Years baking</div>
+        </div>
+      </div>
+
+      <!-- Content -->
+      <div class="about-content">
+        <div class="eyebrow reveal">Our Philosophy</div>
+        <h2 class="display-h2 reveal reveal-delay-1" id="about-heading">
+          Slow bread.<br>
+          <em>Real flavour.</em>
+        </h2>
+        <p class="body-lg reveal reveal-delay-2">
+          We started Fleur &amp; Flour in 2019 with one belief: that genuine bread — the kind that nourishes and satisfies — cannot be rushed. Every loaf begins 48 hours before it reaches you.
+        </p>
+        <p class="body-lg reveal reveal-delay-3">
+          We mill heritage grain varieties freshly each week, tend wild sourdough cultures daily, and shape every loaf by hand. Our laminated pastries use AOP-certified French butter, applied in 27 precise layers.
+        </p>
+
+        <div class="about-values reveal reveal-delay-4">
+          <div class="about-value">
+            <div class="about-value-icon">🌾</div>
+            <div class="about-value-text">
+              <h4>Heritage Grain</h4>
+              <p>We source emmer, spelt and rye from small Thai farms. Freshly milled for maximum flavour and nutrition.</p>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">🧈</div>
+            <div class="about-value-text">
+              <h4>AOP French Butter</h4>
+              <p>Isigny Sainte-Mère AOP — with 84% fat content and a characteristic hazelnut richness. Nothing else comes close.</p>
+            </div>
+          </div>
+          <div class="about-value">
+            <div class="about-value-icon">⏱</div>
+            <div class="about-value-text">
+              <h4>20-Hour Fermentation</h4>
+              <p>Cold-proofed overnight. The long ferment develops complex flavour and improves digestibility.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="reveal reveal-delay-5" style="margin-top: 0.5rem">
+          <a href="#contact" class="btn btn-primary">
+            Visit Us
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     GALLERY
+══════════════════════════════════════════════════ -->
+<section class="section section-alt" id="gallery" aria-labelledby="gallery-heading">
+  <div class="container">
+    <div class="section-header centered">
+      <div class="eyebrow" style="justify-content:center">From the Kitchen</div>
+      <h2 class="display-h2" id="gallery-heading" style="margin-top:0.75rem">
+        A Glimpse Inside
+      </h2>
+    </div>
+    <div id="gallery-grid" class="gallery-grid" role="list" aria-label="Bakery photo gallery"></div>
+  </div>
+</section>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer">
+  <img id="lightbox-img" src="" alt="" style="display:block"/>
+  <button class="lightbox-close" id="lightbox-close" aria-label="Close image viewer">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+    </svg>
+  </button>
+  <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous image">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M15 18l-6-6 6-6"/>
+    </svg>
+  </button>
+  <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next image">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+      <path d="M9 18l6-6-6-6"/>
+    </svg>
+  </button>
+  <div class="lightbox-caption" id="lightbox-caption"></div>
+</div>
+
+<!-- ══════════════════════════════════════════════════
+     REVIEWS
+══════════════════════════════════════════════════ -->
+<section class="section" id="reviews" aria-labelledby="reviews-heading">
+  <div class="container">
+
+    <div class="section-header centered">
+      <div class="eyebrow" style="justify-content:center">What Our Customers Say</div>
+      <h2 class="display-h2" id="reviews-heading" style="margin-top:0.75rem">
+        Loved by Bangkok
+      </h2>
+    </div>
+
+    <!-- Rating summary -->
+    <div class="reviews-rating-summary reveal" aria-label="Overall rating: 4.9 out of 5 from 240 reviews">
+      <div class="rating-big">4.9</div>
+      <div class="rating-info">
+        <div class="rating-stars" aria-hidden="true">★★★★★</div>
+        <div class="rating-count">From 240 verified reviews</div>
+        <div style="font-size:0.8rem; color:var(--charcoal-mid); margin-top:0.25rem">
+          Google · Facebook · TripAdvisor
+        </div>
+      </div>
+    </div>
+
+    <div class="reviews-slider-wrap">
+      <div class="reviews-slider" id="reviews-slider" role="list" aria-label="Customer reviews"></div>
+    </div>
+
+    <div class="slider-controls" role="group" aria-label="Review navigation">
+      <button class="slider-btn" id="slider-prev" aria-label="Previous reviews" disabled>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M15 18l-6-6 6-6"/>
+        </svg>
+      </button>
+      <button class="slider-btn" id="slider-next" aria-label="Next reviews">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+          <path d="M9 18l6-6-6-6"/>
+        </svg>
+      </button>
+      <div class="slider-dots" id="slider-dots" role="tablist" aria-label="Review pages"></div>
+      <div style="margin-left:auto">
+        <a href="#contact" class="btn btn-ghost">
+          Leave a review
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M5 12h14M12 5l7 7-7 7"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     NEWSLETTER
+══════════════════════════════════════════════════ -->
+<section class="section section-alt" id="newsletter" aria-labelledby="newsletter-heading">
+  <div class="container">
+    <div class="newsletter-inner">
+
+      <!-- Visual -->
+      <div class="newsletter-visual reveal">
+        <img
+          class="newsletter-img"
+          src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?w=800&q=80"
+          alt="Early morning baking at Fleur &amp; Flour"
+          loading="lazy" width="800" height="600"
+        />
+        <div class="newsletter-img-badge" aria-hidden="true">
+          New&nbsp;Arrivals Weekly
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="newsletter-form-wrap">
+        <div class="eyebrow reveal">Stay in the know</div>
+        <h2 class="display-h2 reveal reveal-delay-1" id="newsletter-heading">
+          Fresh from the oven<br><em>to your inbox</em>
+        </h2>
+        <p class="body-lg reveal reveal-delay-2">
+          Be the first to know about new breads, seasonal specials and
+          limited weekend editions — before they sell out.
+        </p>
+
+        <div class="newsletter-perks reveal reveal-delay-3">
+          <div class="newsletter-perk">
+            <div class="newsletter-perk-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            Weekly menu announcements
+          </div>
+          <div class="newsletter-perk">
+            <div class="newsletter-perk-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            Subscriber-only discounts
+          </div>
+          <div class="newsletter-perk">
+            <div class="newsletter-perk-icon">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+            </div>
+            Early access to seasonal specials
+          </div>
+        </div>
+
+        <form class="newsletter-form" id="newsletter-form" novalidate aria-label="Newsletter subscription">
+          <label for="nl-email" class="sr-only">Your email address</label>
+          <input
+            id="nl-email"
+            class="newsletter-input"
+            type="email"
+            placeholder="your@email.com"
+            autocomplete="email"
+            required
+            aria-required="true"
+          />
+          <button class="newsletter-submit" type="submit">
+            Subscribe
+          </button>
+        </form>
+        <div class="newsletter-success" id="newsletter-success" role="status">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+            <polyline points="22 4 12 14.01 9 11.01"/>
+          </svg>
+          You're subscribed — thank you! 🎉
+        </div>
+        <p class="newsletter-note reveal reveal-delay-4">
+          No spam, ever. Unsubscribe any time. See our
+          <a href="#">Privacy Policy</a>.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     CONTACT
+══════════════════════════════════════════════════ -->
+<section class="section" id="contact" aria-labelledby="contact-heading">
+  <div class="container">
+
+    <div class="section-header">
+      <div class="eyebrow">Find Us</div>
+      <h2 class="display-h2" id="contact-heading">
+        Visit the Bakery
+      </h2>
+      <p class="body-lg" style="margin-top:0.75rem; max-width:50ch">
+        We're open Tuesday through Sunday. Come early — popular items
+        often sell out before noon.
+      </p>
+    </div>
+
+    <div class="contact-layout">
+
+      <!-- Info + Map -->
+      <div class="contact-info">
+        <div class="contact-detail reveal">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+          </div>
+          <div class="contact-detail-content">
+            <h4>Address</h4>
+            <p>
+              42 Sukhumvit Soi 26<br>
+              Khlong Toei, Bangkok 10110<br>
+              <a href="https://maps.google.com" target="_blank" rel="noopener">Get directions →</a>
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-detail reveal reveal-delay-1">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10"/>
+              <polyline points="12 6 12 12 16 14"/>
+            </svg>
+          </div>
+          <div class="contact-detail-content">
+            <h4>Opening Hours</h4>
+            <p>
+              Tuesday – Friday: 7:00 am – 5:00 pm<br>
+              Saturday – Sunday: 7:00 am – 3:00 pm<br>
+              Monday: Closed
+            </p>
+          </div>
+        </div>
+
+        <div class="contact-detail reveal reveal-delay-2">
+          <div class="contact-detail-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2.18L6.6 2a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.18 6.18l.99-.99a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </div>
+          <div class="contact-detail-content">
+            <h4>Contact</h4>
+            <p>
+              <a href="tel:+66812345678">+66 81 234 5678</a><br>
+              <a href="mailto:hello@fleurandflour.co.th">hello@fleurandflour.co.th</a><br>
+              <a href="#">@fleurandflour.bkk</a>
+            </p>
+          </div>
+        </div>
+
+
+
+    <iframe
+
+        src="https://www.google.com/maps?q=42+Sukhumvit+Soi+26+Bangkok&output=embed"
+
+        loading="lazy"
+
+        allowfullscreen
+
+        referrerpolicy="no-referrer-when-downgrade">
+
+    </iframe>
+
+
+
+</div>
+
+      <!-- Form -->
+      <div>
+        <form class="contact-form reveal" id="contact-form" novalidate aria-label="Send us a message">
+          <h3 class="display-h3" style="margin-bottom:1.5rem">Send a message</h3>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label class="form-label" for="cf-name">Name</label>
+              <input class="form-input" id="cf-name" type="text" placeholder="Your name" required autocomplete="name"/>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="cf-email">Email</label>
+              <input class="form-input" id="cf-email" type="email" placeholder="your@email.com" required autocomplete="email"/>
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="cf-subject">Subject</label>
+            <select class="form-select form-input" id="cf-subject">
+              <option value="">Select a topic…</option>
+              <option>Order enquiry</option>
+              <option>Wholesale / catering</option>
+              <option>Private events</option>
+              <option>Feedback</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="cf-message">Message</label>
+            <textarea class="form-textarea" id="cf-message" placeholder="How can we help you?" required></textarea>
+          </div>
+
+          <button class="btn btn-primary" type="submit" style="width:100%; justify-content:center; padding-block:1rem">
+            Send Message
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="22" y1="2" x2="11" y2="13"/>
+              <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+            </svg>
+          </button>
+
+          <p class="newsletter-note" style="text-align:center; margin-top:0.75rem">
+            We reply within 24 hours, usually sooner.
+          </p>
+        </form>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════════════ -->
+<footer class="footer" role="contentinfo">
+  <div class="container">
+
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-mark" aria-hidden="true">F</div>
+          <span class="footer-logo-name">Fleur &amp; Flour</span>
+        </div>
+        <p class="footer-tagline">
+          Slow bread. Real flavour.<br>Baked in Bangkok since 2019.
+        </p>
+        <nav class="footer-socials" aria-label="Social media links">
+          <a class="footer-social" href="#" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+            </svg>
+          </a>
+          <a class="footer-social" href="#" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </a>
+          <a class="footer-social" href="#" aria-label="LINE">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+              <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+          </a>
+        </nav>
+      </div>
+
+      <!-- Links -->
+      <div class="footer-col">
+        <h4>Bakery</h4>
+        <ul class="footer-links">
+          <li><a class="footer-link" href="#featured">Today's Menu</a></li>
+          <li><a class="footer-link" href="#bestsellers">Bestsellers</a></li>
+          <li><a class="footer-link" href="#about">Our Story</a></li>
+          <li><a class="footer-link" href="#gallery">Gallery</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Order</h4>
+        <ul class="footer-links">
+          <li><a class="footer-link" href="#contact">Order Online</a></li>
+          <li><a class="footer-link" href="#contact">Wholesale</a></li>
+          <li><a class="footer-link" href="#contact">Catering</a></li>
+          <li><a class="footer-link" href="#newsletter">Newsletter</a></li>
+        </ul>
+      </div>
+
+      <!-- Hours -->
+      <div class="footer-col">
+        <h4>Opening Hours</h4>
+        <div class="footer-hours">
+          <div class="footer-hour">
+            <span class="footer-hour-day">Monday</span>
+            <span class="footer-hour-time">Closed</span>
+          </div>
+          <div class="footer-hour">
+            <span class="footer-hour-day">Tue – Fri</span>
+            <span class="footer-hour-time">7am – 5pm</span>
+          </div>
+          <div class="footer-hour">
+            <span class="footer-hour-day">Sat – Sun</span>
+            <span class="footer-hour-time">7am – 3pm</span>
+          </div>
+        </div>
+        <p style="font-size:0.78rem; color:rgba(255,255,255,0.3); margin-top:1rem; line-height:1.5">
+          Items often sell out before closing time. We recommend arriving before 10am for the full selection.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="footer-bottom">
+      <p class="footer-copy">© 2026 Fleur &amp; Flour. All rights reserved.</p>
+      <nav class="footer-legal" aria-label="Legal links">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Service</a>
+        <a href="#">Cookie Policy</a>
+      </nav>
+    </div>
+
+  </div>
+</footer>
+
+<!-- Cart overlay -->
+<div class="cart-overlay" id="cart-overlay" aria-hidden="true"></div>
+
+<!-- Cart Drawer -->
+<aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-modal="true" role="dialog">
+  <div class="cart-drawer-header">
+    <div class="cart-drawer-title">
+      <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/>
+        <line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 0 1-8 0"/>
+      </svg>
+      Your Basket
+    </div>
+    <button class="cart-drawer-close" id="cart-drawer-close" aria-label="Close cart">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+      </svg>
+    </button>
+  </div>
+  <div class="cart-drawer-body" id="cart-drawer-body"></div>
+  <div class="cart-drawer-footer" id="cart-drawer-footer"></div>
+</aside>
+
+<!-- Toast container -->
+<div class="toast-container" id="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+<section class="social-section">
+
+    
+
+
+<section class="shop-section">
+
+
+    <h2>Follow Us</h2>
+
+    <div class="social-grid">
+
+        <a href="#">
+            <img src="https://cdn.simpleicons.org/facebook/1877F2" alt="Facebook">
+        </a>
+
+        <a href="#">
+            <img src="https://cdn.simpleicons.org/instagram/E4405F" alt="Instagram">
+        </a>
+
+        <a href="#">
+            <img src="https://cdn.simpleicons.org/youtube/FF0000" alt="YouTube">
+        </a>
+
+        <a href="#">
+            <img src="https://cdn.simpleicons.org/line/00C300" alt="LINE">
+        </a>
+
+        <a href="#">
+            <img src="https://cdn.simpleicons.org/tiktok/000000" alt="TikTok">
+        </a>
+
+    </div>
+
+    <h2 class="shop-title">Shop Online</h2>
+
+    <div class="social-grid">
+
+        <a href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/Lazada_%282019%29.svg/960px-Lazada_%282019%29.svg.png"
+                 alt="Lazada">
+        </a>
+
+        <a href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/Shopee.svg"
+                 alt="Shopee">
+        </a>
+
+        <a href="#">
+            <img src="https://tse2.mm.bing.net/th/id/OIP.ZaBx0TS1gkRsMrHWHRPjjgHaH-?r=0&rs=1&pid=ImgDetMain&o=7&rm=3.svg"
+                 alt="Tiktok shop">
+        </a>
+
+        <a href="#">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f6/Grab_Logo.svg/960px-Grab_Logo.svg.png"
+                 alt="Grab">
+        </a>
+
+        
+
+
+
+    </div>
+
+</section>
+
+
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
+
+
